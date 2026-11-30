@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-30 (second run)
+- No date changes; all 25 rows re-verified. JEE Main S1 correction window closed Nov 29; no extension; S1 Jan 20–24 & 28 and S2 Apr 2–7 unchanged (Careers360 live blog). BITSAT still not official (Careers360 updated Nov 28: registration "likely" Dec 15). MHT CET registration still not opened (Careers360 updated Nov 28; its PCM Attempt 2 dates still inconsistent: May 6–8 vs May 10–15; row not changed). GUJCET still not announced (PW Nov 18). NEET UG date/mode still not notified (Careers360 Nov 25; only a Nov 7 NTA call for exam centres). AEEE last date still unclear (Careers360 Nov 25 lists Apr 15 = exam start; not changed). JEE Advanced registration; MET exam dates; KIITEE Phase 2 form start still awaited. KEAM Apr 21–26 still unofficial. CUET UG; COMEDK; WBJEE; KCET; TS/AP EAPCET; OJEE; NEST; NATA; ISI; IISER IAT; IIITH still not announced. All news.json items already reflected.
+- verified_on stays 2026-11-30 for all 25 rows.
+
 ## 2026-11-30
 - No date changes; all 25 rows re-verified. JEE Main S1 correction window Nov 27–29 closed; no extension or city slip date reported; S1 Jan 20–24 & 28 and S2 Apr 2–7 unchanged. BITSAT still not official (Careers360 updated Nov 28: registration "likely" Dec 15 2026). MHT CET registration still not opened (Careers360 updated Nov 17). GUJCET still awaited (PW Nov 18). NEET UG date/mode still not notified by NTA (Careers360 updated Nov 25). JEE Advanced registration; AEEE last date; MET exam dates; KIITEE Phase 2 form start still awaited. KEAM Apr 21–26 still unofficial. CUET UG; COMEDK; WBJEE; KCET; TS/AP EAPCET; OJEE; NEST; NATA; ISI; IISER IAT; IIITH still not announced. All news.json items already reflected.
 - verified_on set to 2026-11-30 for all 25 rows.
