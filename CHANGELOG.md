@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-10
+- SRMJEEE 2027: exam mode changed from Remote Proctored to centre-based CBT; note added. Phase dates unchanged. Sources: https://applications.srmist.edu.in/btech (official) ; https://www.shiksha.com/news/engineering-big-change-for-srmjeee-2027-aspirants-srmist-replaces-remote-proctored-test-with-centre-based-exam-blogId-246806 ; https://news.kollegeapply.com/news/srmjeee-2027-exam-mode-changed-srmist-to-conduct-test-at-160-centres-across-india
+- Not changed (needs check): IISER IAT 2027 reported for Jun 7 2027 9 AM (Shiksha Dec 9; SarvGyan Dec 9; FreeJobAlert Dec 8), but FreeJobAlert says the weekday on the official portal does not match; Jun 7 2027 is a Monday and Jun 7 was also the 2026 date; official page could not be opened. KEAM Apr 21–26: Careers360 Dec 2 says announced but its Dec 4 page says CEE Kerala is yet to announce and lists Apr 17–23 as expected.
+- No other date changes. JEE Main S1 city slip Dec 30 reported by Careers360 (Dec 8) without an NTA notice. BITSAT (Careers360 Dec 7: registration likely third week of Dec) and MHT CET registration (Careers360 Dec 8) still not opened. GUJCET still only "likely" (Careers360 Dec 5). Remaining exams: nothing new official. All news.json items already reflected.
+- verified_on set to 2026-12-10 for all 25 rows.
+
 ## 2026-12-05
 - No date changes; all 25 rows re-verified (run held Dec 2–5 at Raja's request). BITSAT still not official (Careers360 updated Dec 4: registration "likely" Dec 15; exam expected from Apr 15). MHT CET registration still not opened (Careers360 updated Dec 3: form "likely" Dec 2026). GUJCET still only "likely" (Careers360 updated Dec 3: form Dec 15; exam Mar 29 likely). JEE Main S1 city slip Dec 30 still only unofficial reports. JEE Advanced registration still only "likely" Apr 23 (Careers360 Nov 25). AEEE last date still unclear (Careers360 Nov 25 lists Apr 15 = exam start; not changed). KEAM Apr 21–26 still unofficial (KollegeApply: official confirmation awaited). MET exam dates; KIITEE Phase 2 form start still awaited. NEET UG; CUET UG; COMEDK; WBJEE; KCET; TS/AP EAPCET; OJEE; NEST; NATA; ISI; IISER IAT; IIITH still not announced. news.json unchanged since Nov 16; all items already reflected.
 - verified_on set to 2026-12-05 for all 25 rows.
