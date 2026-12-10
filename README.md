@@ -16,7 +16,7 @@ Any change saved here shows on the website within a few minutes.
 | verified_on | Date the row was last checked, `YYYY-MM-DD` |
 
 ## Rules for the daily update
-1. Mark a date Official only if it is on the exam's official website, or confirmed by at least two reliable education news sites.
+1. Update a row only when the exam's official website or an official notice confirms it. News reports are only leads; do not update from them.
 2. Never delete an exam row; only update it.
 3. Never put commas inside a text field (use spaces, `;` or `|`).
 4. If sources conflict, do not change the row — report it instead.
