@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-10 (evening run; official-only rule)
+- No date changes. All 25 exams searched again; no new date could be confirmed from an official source.
+- Official pages read; they match the rows: NTA exam calendar (JEE Main S1 Jan 20–24 & 28; S2 Apr 2–7) https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf ; VITEEE https://viteee.vit.ac.in/ ; SRMJEEE https://webstor.srmist.edu.in/web_assets/downloads/2027/important-dates-for-srmjeee-ug-2027.pdf ; AEEE https://aeee.amrita.edu/
+- Official pages read with no 2027 dates yet: WBJEE; COMEDK; IISER IAT; NEST; ISI; NATA (CoA); OJEE; TGCHE; IIITH; MET. KIITEE home page shows applications live but no dates.
+- Official pages not read in this run: JEE Advanced; BITSAT; MHT CET (page opening was blocked); KCET; GUJCET (no 2027 official page found in search); AP EAPCET (official page found is still the 2025 one). Rows left as they were.
+- Waiting for official confirmation: IISER IAT Jun 7 (Shiksha Dec 9; official site says dates "Soon"). KEAM Apr 21–26 (CEE notice of Dec 3 only says applications "will be invited soon"). JEE Main S1 city slip Dec 30 (no NTA notice). BITSAT; MHT CET and GUJCET registration dates. BITSAT top-1000 scholarship (news.json; no official page read).
+- Unclear; not changed: new NTA website says CUET UG registration opens Feb 2027 (row says Expected Jan) https://www.nta.gov.in/exams/cuet/ , but the page gives two different exam modes and Shiksha reports NTA withdrew some details. It also lists NEET UG as pen and paper https://nta.gov.in/exams/neet/ , while the row says CBT (expected). Both pages were last reviewed on Sep 16 2026.
+- verified_on stays 2026-12-10 for all 25 rows (already set by the earlier run today).
+
 ## 2026-12-10
 - SRMJEEE 2027: exam mode changed from Remote Proctored to centre-based CBT; note added. Phase dates unchanged. Sources: https://applications.srmist.edu.in/btech (official) ; https://www.shiksha.com/news/engineering-big-change-for-srmjeee-2027-aspirants-srmist-replaces-remote-proctored-test-with-centre-based-exam-blogId-246806 ; https://news.kollegeapply.com/news/srmjeee-2027-exam-mode-changed-srmist-to-conduct-test-at-160-centres-across-india
 - Not changed (needs check): IISER IAT 2027 reported for Jun 7 2027 9 AM (Shiksha Dec 9; SarvGyan Dec 9; FreeJobAlert Dec 8), but FreeJobAlert says the weekday on the official portal does not match; Jun 7 2027 is a Monday and Jun 7 was also the 2026 date; official page could not be opened. KEAM Apr 21–26: Careers360 Dec 2 says announced but its Dec 4 page says CEE Kerala is yet to announce and lists Apr 17–23 as expected.
