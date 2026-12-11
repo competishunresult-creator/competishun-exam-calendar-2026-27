@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-11 (second run)
+- No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again; no new date confirmed by an official source.
+- Leads checked (news only; not official): BITSAT registration "around Dec 16" (Careers360 updated Dec 10; says official details yet to be published). IISER IAT Jun 7 (Careers360 Dec 8; SarvGyan Dec 9; no official IISER notice cited). JEE Main S1 city slip Dec 30 (Careers360 Dec 8; no NTA notice). GUJCET form Dec 15 only "likely" (Careers360 Dec 5). KEAM Apr 17–23 vs Apr 21–26 still conflicting (Careers360 Dec 4). CUET UG registration Feb 2027 and exam May 2027 only "expected" (Careers360 Dec 4).
+- No official notice found for NEET UG; COMEDK; WBJEE; KCET; TS/AP EAPCET; OJEE; NEST; NATA; ISI; IIITH; MHT CET registration; MET exam dates; KIITEE Phase 2 form start; AEEE last date; JEE Advanced registration.
+- news/news.json unchanged; all items already reflected or listed as waiting.
+- verified_on stays 2026-12-11 for all 25 rows.
+
 ## 2026-12-11
 - No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again; no new date confirmed by an official source.
 - Leads checked (news only; not official): JEE Main S1 city slip Dec 30 (Careers360 updated Dec 8; no NTA notice found). BITSAT registration "third week of Dec" (Careers360 updated Dec 10 says official details yet to be published). MHT CET registration still TBA; Attempt 2 dates still inconsistent on Careers360 (updated Dec 10). GUJCET form Dec 15 only "likely" (Careers360 Dec 5). KEAM exam Apr 17–23 vs Apr 21–26 conflict on Careers360 (Dec 4); CEE Kerala yet to announce. JEE Advanced registration Apr 23 only "likely". IISER IAT Jun 7 still not on the official site.
