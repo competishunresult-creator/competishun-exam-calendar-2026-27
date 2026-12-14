@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-14
+- No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again (two or more queries each); no new date confirmed by an official source.
+- Official pages read: admissions.bits-pilani.ac.in/FD/FD.html and bits-pilani.ac.in/BITSAT still show BITSAT-2026 content only; no 2027 dates. Row unchanged.
+- Leads checked (news only; not official): BITSAT registration "expected Dec 15" (Careers360 updated Dec 14). GUJCET form "likely" Dec 15 and exam Mar 29 "likely" (Careers360 Dec 5; KollegeApply Dec 11 says portal not active). KEAM 2027 website live with CEE notice of Dec 3 asking students to arrange certificates; no dates yet (KollegeApply Dec 4; CollegePravesh Dec 3). IISER IAT Jun 7 (Careers360 Dec 8; SarvGyan Dec 9; no IISER notice cited). JEE Main S1 city slip Dec 30 (Careers360 Dec 13; no NTA notice found). MHT CET registration still "expected" (Careers360 Dec 12). CUET UG Feb/May 2027 only "expected" (Careers360 Dec 14).
+- No official notice found for NEET UG; CUET UG; COMEDK; WBJEE; KCET; TS/AP EAPCET; OJEE; NEST; NATA; ISI; IIITH; MET exam dates; KIITEE Phase 2 form start; AEEE last date; JEE Advanced registration.
+- news/news.json unchanged; all items already reflected or listed as waiting.
+- verified_on set to 2026-12-14 for all 25 rows.
+
 ## 2026-12-13
 - No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again (two or more queries each); no new date confirmed by an official source.
 - Official page read: jeeadv.ac.in (Nov 13 2026 notices) still shows only the May 23 2027 exam date and eligibility link; no registration dates. Row unchanged.
