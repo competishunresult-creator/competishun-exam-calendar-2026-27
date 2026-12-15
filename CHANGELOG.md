@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-15 (second run)
+- No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again (two or more queries each); no new date confirmed by an official source.
+- Official-site searches (bitsadmission / gujcet.gseb.org / jeemain.nta.nic.in / nta.ac.in) returned no new 2027 notice.
+- Leads checked (news only; not official): BITSAT registration "expected Dec 15" (Careers360 updated Dec 14 says not officially announced). GUJCET form expected Dec; portal not live and GSEB has not confirmed dates (KollegeApply Dec 11); exam expected after Mar 19 (PW). JEE Main S1 city slip Dec 30 (Careers360 Dec 13; no NTA notice found). NEET UG 2027 CBT; final decision awaited after task force report (no NTA notice). IISER IAT Jun 7; KEAM Apr 21–26 still news only.
+- news/news.json unchanged; all items already reflected or listed as waiting.
+- verified_on stays 2026-12-15 for all 25 rows.
+
 ## 2026-12-15
 - No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again (two or more queries each); no new date confirmed by an official source.
 - Official pages read: admissions.bits-pilani.ac.in/FD/FD.html and bits-pilani.ac.in/BITSAT still show BITSAT-2026 content only (one "New Scholarships BITSAT 2027" link; no 2027 dates). jeeadv.ac.in still shows only the Nov 13 2026 notices (exam May 23 2027 and eligibility); no registration dates. Rows unchanged.
