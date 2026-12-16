@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-16 (second run)
+- No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again (two or more queries each); no new date confirmed by an official source.
+- Official pages read: gujcet.gseb.org lists a press note "GUJCET-2027 application forms" (PressNote_Date.pdf) but the page shows no dates and says "New Candidate Registration has been closed"; the PDF could not be opened in this run. gseb.org shows only a "GUJCET Exam Registration 2027" link. admissions.bits-pilani.ac.in/FD/FD.html says the AY 2027-28 admission cycle "will open in December 2026 (tentatively)"; no BITSAT 2027 dates yet. Rows unchanged.
+- Leads checked (news only; not official): GUJCET 2027 registration Dec 16–30 2026 and exam Mar 28 2027 (Careers360/Shiksha/DeshGujarat Dec 14 citing GSEB notice) — dates not yet read on an official page. BITSAT registration "expected" (Careers360 updated Dec 16; not confirmed). JEE Main S1 city slip Dec 30 (Careers360 Dec 13; no NTA notice). IISER IAT Jun 7; KEAM Apr 21–26; NEET UG 2027 CBT decision — still news only.
+- news/news.json unchanged; all items already reflected or listed as waiting.
+- verified_on stays 2026-12-16 for all 25 rows.
+
 ## 2026-12-16
 - No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again (two or more queries each); no new date confirmed by an official source.
 - Official-site searches (iiseradmission.in / bitsadmission.com / gujcet.gseb.org / jeemain.nta.nic.in / nta.ac.in / cee.kerala.gov.in) returned no new 2027 notice.
