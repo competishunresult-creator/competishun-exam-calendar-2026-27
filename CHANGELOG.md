@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-16
+- No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again (two or more queries each); no new date confirmed by an official source.
+- Official-site searches (iiseradmission.in / bitsadmission.com / gujcet.gseb.org / jeemain.nta.nic.in / nta.ac.in / cee.kerala.gov.in) returned no new 2027 notice.
+- Leads checked (news only; not official): BITSAT registration "expected Dec 15" (Careers360 updated Dec 14 says not officially announced; SelfStudys says no official info). GUJCET portal not live; GSEB has not confirmed dates (KollegeApply Dec 11). JEE Main S1 city slip Dec 30 (Careers360 Dec 13; no NTA notice linked; page also shows a year mismatch). KEAM Apr 21–26 marked "Unofficial" (Shiksha Dec 4). IISER IAT Jun 7 (Careers360; no IISER notice found). CUET UG "dates released" headline (Collegedunia; page could not be opened; no NTA notice found). NEET UG 2027 CBT decision still awaited (no NTA notice).
+- news/news.json unchanged; all items already reflected or listed as waiting.
+- verified_on set to 2026-12-16 for all 25 rows.
+
 ## 2026-12-15 (second run)
 - No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again (two or more queries each); no new date confirmed by an official source.
 - Official-site searches (bitsadmission / gujcet.gseb.org / jeemain.nta.nic.in / nta.ac.in) returned no new 2027 notice.
