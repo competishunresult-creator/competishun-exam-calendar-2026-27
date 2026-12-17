@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-17
+- IISER IAT 2027: exam date set to Jun 6 2027 (Sunday; CBT); date_type now "Partly Official"; s1_exam_start/s1_exam_end = 2027-06-06. Source: https://www.iiseradmission.in/iat ("IISER Aptitude Test (IAT 2027) will be conducted on June 6; 2027 (Sunday)"). Registration dates not yet on the official page. Note: news sites say Jun 7; the official page says Jun 6.
+- All other rows unchanged. All 25 exams searched again (two or more queries each).
+- Leads checked (news only; not official): GUJCET 2027 registration Dec 16–30 and exam Mar 28 2027 (Careers360/Shiksha/Collegedunia/PW) — gujcet.gseb.org still shows no dates and the press note PDF could not be opened. BITSAT 2027 registration "live updates" (Careers360) — bitsadmission.com could not be read. NEET UG 2027 CBT over 5–6 days (news reports; no NTA notice). JEE Main S1 city slip Dec 30 (news only). KEAM Apr 21–26 (reported; official confirmation awaited).
+- news/news.json unchanged; all items already reflected or listed as waiting.
+- verified_on set to 2026-12-17 for all 25 rows.
+
 ## 2026-12-16 (second run)
 - No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again (two or more queries each); no new date confirmed by an official source.
 - Official pages read: gujcet.gseb.org lists a press note "GUJCET-2027 application forms" (PressNote_Date.pdf) but the page shows no dates and says "New Candidate Registration has been closed"; the PDF could not be opened in this run. gseb.org shows only a "GUJCET Exam Registration 2027" link. admissions.bits-pilani.ac.in/FD/FD.html says the AY 2027-28 admission cycle "will open in December 2026 (tentatively)"; no BITSAT 2027 dates yet. Rows unchanged.
