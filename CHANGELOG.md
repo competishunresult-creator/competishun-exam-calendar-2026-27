@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-22 (second run)
+- No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again (two or more queries each); no new date confirmed by an official source.
+- Official pages read: admissions.bits-pilani.ac.in/FD/FD.html still says "Application form will be live by 21-DEC-2026" (no last date; exam dates or fee yet). aeee.amrita.edu: registration open; exam Apr 15 – May 7 2027 (tentative); last date and slot booking dates "will be announced soon". jeeadv.ac.in: only May 23 2027 exam date and eligibility link; no registration dates. Rows unchanged.
+- Leads checked (news only; not official): BITSAT form not yet live (Shiksha Dec 21; Careers360 says by Dec 23; one listing says "Postponed"). AEEE last date Apr 15 (Careers360 table; its own text says not declared). GUJCET registration Dec 16–30 and exam Mar 28 (Careers360; no GSEB page readable). NEET UG 2027 hybrid mode likely; panel report due Dec 28; dates by end Jan (news only). JEE Main S1 city slip Dec 30 (news only). KEAM Apr 21–26 (reported).
+- news/news.json unchanged; all items already reflected or listed as waiting.
+- verified_on stays 2026-12-22 for all 25 rows.
+
 ## 2026-12-22
 - COMEDK UGET 2027: exam date set to Saturday May 8 2027 (CBT; all India); date_type now "Partly Official"; s1_exam_start/s1_exam_end = 2027-05-08. Source: COMEDK notification dated 14.12.2026 — https://www.comedk.org/uploads/Notification-of-UG-Entrance-Test-Date.pdf ("UGET – 2027 will be conducted on Saturday the 8th May 2027"). Registration dates and brochure not yet out.
 - BITSAT 2027: registration text set to "Form to go live by Dec 21 2026 (official notice)"; notes updated. Source: https://admissions.bits-pilani.ac.in/FD/FD.html ("Application form will be live by 21-DEC-2026"). Actual opening; last date; exam dates and fee not yet confirmed on an official page, so no ISO dates filled and date_type stays "Expected".
