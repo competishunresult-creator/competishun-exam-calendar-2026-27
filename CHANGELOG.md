@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-22
+- COMEDK UGET 2027: exam date set to Saturday May 8 2027 (CBT; all India); date_type now "Partly Official"; s1_exam_start/s1_exam_end = 2027-05-08. Source: COMEDK notification dated 14.12.2026 — https://www.comedk.org/uploads/Notification-of-UG-Entrance-Test-Date.pdf ("UGET – 2027 will be conducted on Saturday the 8th May 2027"). Registration dates and brochure not yet out.
+- BITSAT 2027: registration text set to "Form to go live by Dec 21 2026 (official notice)"; notes updated. Source: https://admissions.bits-pilani.ac.in/FD/FD.html ("Application form will be live by 21-DEC-2026"). Actual opening; last date; exam dates and fee not yet confirmed on an official page, so no ISO dates filled and date_type stays "Expected".
+- All other rows unchanged. All 25 exams searched again (two or more queries each).
+- Leads checked (news only; not official): GUJCET 2027 registration Dec 16–30 and exam Mar 28 (news; GSEB page/PDF still not readable). KEAM Apr 21–26 (reported). NEET UG 2027 CBT over 5–6 days (reports; no NTA notice). JEE Main S1 city slip Dec 30 (news only). BITSAT expected last date Mar 2027 and sessions Apr/May (news only).
+- news/news.json unchanged; all items already reflected or listed as waiting.
+- verified_on set to 2026-12-22 for all 25 rows.
+
 ## 2026-12-17 (second run)
 - No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again (two or more queries each); no new date confirmed by an official source.
 - Official pages read: gujcet.gseb.org/ApplicantRegistration.aspx lists the press note "GUJCET-2027 application forms" (Instructions/PressNote_Date.pdf) but the page shows no dates and still says "New Candidate Registration has been closed"; the PDF has no readable text (scanned). gseb.org could not be opened. admissions.bits-pilani.ac.in/FD/FD.html still says the AY 2027-28 cycle "will open in December 2026 (tentatively)"; no BITSAT 2027 dates. Rows unchanged.
