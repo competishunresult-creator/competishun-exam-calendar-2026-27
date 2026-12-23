@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-23 (second run)
+- BITSAT 2027: registration text changed to "Form to go live by Dec 23 2026 (tentative; official notice)" (was Dec 21); notes updated. Source: https://admissions.bits-pilani.ac.in/FD/FD.html ("Application form will be live by 23-DEC-2026 (tentative)"). Form not yet live on the page read; no ISO dates filled; date_type stays "Expected".
+- All other rows unchanged. All 25 exams searched again (two or more queries each).
+- Official pages read: jeeadv.ac.in (only May 23 2027 exam date and eligibility link; no registration dates). admissions.bits-pilani.ac.in/BITSAT_LP and bits-pilani.ac.in/bitsat still show the 2026 cycle.
+- Leads checked (news only; not official): AEEE last date Apr 15 (Careers360 table; its own text says not declared). GUJCET registration Dec 16–30 and exam Mar 28 (news; no GSEB page read). NEST registration expected Jan 2027 (news only). NEET UG 2027 CBT over 5–6 days (news only). JEE Main S1 city slip Dec 30 (news only). KEAM Apr 21–26 (reported).
+- news/news.json unchanged; all items already reflected or listed as waiting.
+- verified_on stays 2026-12-23 for all 25 rows.
+
 ## 2026-12-23
 - No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again (two or more queries each); no new date confirmed by an official source.
 - Official pages read: aeee.amrita.edu: registration open (opened Nov 7 2026); exam Apr 15 – May 7 2027 (tentative); last date and slot booking dates "will be announced soon". admissions.bits-pilani.ac.in/BITSAT_LP and bits-pilani.ac.in/bitsat still show only the BITSAT 2026 cycle. ugadmissions.iiit.ac.in pages still say 2026. Rows unchanged.
