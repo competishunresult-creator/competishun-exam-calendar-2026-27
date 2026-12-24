@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-24 (second run)
+- ISI Admission Test 2027: exam date set to Sunday May 9 2027; date_type now "Partly Official"; s1_exam_start/s1_exam_end = 2027-05-09; notes updated. Source: https://admission.isical.ac.in/ ("The Admission Test for ISI will be held on 09 May (Sunday) 2027"; date of announcement Dec 22 2026). Registration dates not yet out.
+- All other rows unchanged. All 25 exams searched again (two or more queries each).
+- Official pages read: admissions.bits-pilani.ac.in/FD/FD.html still says "Application form will be live by 23-DEC-2026 (tentative)"; no last date; exam dates or fee. nestexam.in: "Register / Login (will be activated in January 2027)"; important dates "to be updated soon". Rows unchanged.
+- Leads checked (news only; not official): BITSAT form delayed with no revised date (Shiksha Dec 24). GUJCET registration Dec 16–30 and exam Mar 28 (Careers360; no GSEB page found). AEEE last date Apr 15 (Careers360 table; its own text says not declared). NEET UG 2027 hybrid mode likely; Nilekani panel report due Dec 28 (news only). JEE Main S1 city slip Dec 30 (news only). KEAM Apr 21–26 (reported). KCET UGCET 2027 page activated; notification awaited (news).
+- news/news.json unchanged; all items already reflected or listed as waiting.
+- verified_on set to 2026-12-24 for all 25 rows.
+
 ## 2026-12-24
 - No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again (two or more queries each); no new date confirmed by an official source.
 - Official page read: admissions.bits-pilani.ac.in still says "BITSAT-2027 Application form will be live by 23-DEC-2026 (tentative)"; no apply link; no last date; exam dates or fee. BITSAT row unchanged.
