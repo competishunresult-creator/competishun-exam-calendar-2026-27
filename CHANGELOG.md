@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-24
+- No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again (two or more queries each); no new date confirmed by an official source.
+- Official page read: admissions.bits-pilani.ac.in still says "BITSAT-2027 Application form will be live by 23-DEC-2026 (tentative)"; no apply link; no last date; exam dates or fee. BITSAT row unchanged.
+- Leads checked (news only; not official): BITSAT form delayed past Dec 23 with no revised date (Shiksha Dec 24). GUJCET registration Dec 16–30 and exam Mar 28 (news; no GSEB page found in search). NEET UG 2027 mode decision expected soon; Nilekani panel report due Dec 28 (news only). JEE Main S1 city slip (news only). KEAM Apr 21–26 (reported). NEST registration expected Jan 2027 (news only). AEEE last date (not declared on official site).
+- news/news.json unchanged; all items already reflected or listed as waiting.
+- verified_on set to 2026-12-24 for all 25 rows.
+
 ## 2026-12-23 (second run)
 - BITSAT 2027: registration text changed to "Form to go live by Dec 23 2026 (tentative; official notice)" (was Dec 21); notes updated. Source: https://admissions.bits-pilani.ac.in/FD/FD.html ("Application form will be live by 23-DEC-2026 (tentative)"). Form not yet live on the page read; no ISO dates filled; date_type stays "Expected".
 - All other rows unchanged. All 25 exams searched again (two or more queries each).
