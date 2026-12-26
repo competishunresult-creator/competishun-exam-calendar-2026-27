@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-26 (second run)
+- No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again (two or more queries each); no new date confirmed by an official source read in this run.
+- Official page read: admissions.bits-pilani.ac.in/FD/FD.html still says "Application form will be live by 28-DEC-2026 (tentative)"; Important Dates shows only "Start of BITSAT-2027 Application" 28-DEC-2026; no last date; exam dates or fee. BITSAT row unchanged.
+- New lead (news only; not official): KCET (UGCET) 2027 on Apr 16–17 2027 (Kannada test Apr 15); applications Jan 10 – Feb 10 2027; released by Karnataka Higher Education Minister on Dec 24 (Deccan Herald; Careers360; Shiksha). No KEA official page or notice found in search. KCET row unchanged.
+- Other leads still waiting (news only): GUJCET registration Dec 16–30 and exam Mar 28 2027 (Careers360; no GSEB page found). MHT CET 2027 registration not yet open (Shiksha Dec 26). NEET UG 2027 mode/dates awaited; Nilekani panel tenure till Jan 2027 (news). JEE Main S1 city slip Dec 30 (news). KEAM Apr 21–26 (reported). NEST registration expected Jan 2027 (news).
+- news/news.json unchanged; all items already reflected or listed as waiting.
+- verified_on stays 2026-12-26 for all 25 rows.
+
 ## 2026-12-26
 - BITSAT 2027: registration text changed to "Form to go live by Dec 28 2026 (tentative; official notice)" (was Dec 23); notes updated. Source: https://admissions.bits-pilani.ac.in/FD/FD.html and https://admissions.bits-pilani.ac.in/ ("Application form will be live by 28-DEC-2026 (tentative)"). Form not live; no last date; exam dates or fee on official pages; no ISO dates filled; date_type stays "Expected".
 - All other rows unchanged. All 25 exams searched again (two or more queries each).
