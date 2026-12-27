@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-27 (second run)
+- No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again (two or more queries each); no new date confirmed by an official source read in this run.
+- Official pages read: admissions.bits-pilani.ac.in/FD/FD.html still says "Application form will be live by 28-DEC-2026 (tentative)"; no last date; exam dates or fee. BITSAT_LP page still shows the 2026 cycle. aeee.amrita.edu: registration open; exam Apr 15 – May 7 2027 (FAQ says tentative); last date and slot booking dates "will be announced soon". Rows unchanged.
+- Leads checked (news only; not official): JEE Main 2027 S1 form withdrawal with 80% fee refund till Dec 28 11:50 pm (Careers360; Deccan Herald; Shiksha; no NTA notice found in search). JEE Main S1 city slip Dec 30 (news only). KCET (UGCET) 2027 on Apr 16–17; applications from Jan 10 (Collegedunia cites a KEA post on X; no KEA page or notice found in search). GUJCET registration Dec 16–30 and exam Mar 28 2027 (Careers360; no GSEB page found). NEET UG 2027 hybrid mode likely; Nilekani panel report due Dec 28 (news only). KEAM Apr 21–26 (reported). NEST registration expected Jan 2027 (news only). MHT CET 2027 registration not yet open.
+- news/news.json unchanged; all items already reflected or listed as waiting.
+- verified_on stays 2026-12-27 for all 25 rows.
+
 ## 2026-12-27
 - No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again (two or more queries each); no new date confirmed by an official source read in this run.
 - Official pages read: admissions.bits-pilani.ac.in/FD/FD.html still says "Application form will be live by 28-DEC-2026 (tentative)"; no last date; exam dates or fee. BITSAT_LP page still shows the 2026 cycle. aeee.amrita.edu: registration open (opened Nov 7 2026); exam Apr 15 – May 7 2027 (FAQ says tentative); last date and slot booking dates not given. Rows unchanged.
