@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-29 (second run)
+- BITSAT 2027: application form is now live. Official source: https://admissions.bits-pilani.ac.in/FD/FD.html ("BITSAT-2027 application form is now live (posted on 28-DEC-2026)") and https://admissions.bits-pilani.ac.in/ ("BITSAT-2027 Application form is live"). Row changed: date_type Expected -> Partly Official; registration "Opened Dec 28 2026"; s1_label Session 1; s1_reg_start 2026-12-28; notes updated.
+- BITSAT last date and exam dates NOT added: the official Important Dates list shows dates (23-MAR-2027; 20-22 Apr / 21-APR to 03-MAY; 27-29 May / 03-MAY to 08-JUN) but which date goes with which label is unclear in the copy read, and the page says the dates are tentative. The brochure and fee pages could not be opened. Shiksha (Dec 29) reports: registration till Mar 23; S1 exam Apr 20-22; S2 exam May 27-29; fee Rs 3600 / 5600 (male). Waiting for clear official confirmation.
+- All other 24 rows re-verified (two or more searches each); no new official dates. aeee.amrita.edu re-read: registration open; exam Apr 15 - May 7 2027 (tentative); no last date. Leads still waiting for official confirmation: KCET Apr 16-17 and applications Jan 10 - Feb 10; GUJCET registration Dec 16-30 and exam Mar 28; JEE Main S1 city slip Dec 30; NEET UG 2027 mode (Nilekani panel); KEAM Apr 21-26 (reported); NEST registration Jan 2027.
+- news/news.json unchanged; all items already reflected or listed as waiting.
+- verified_on 2026-12-29 for all 25 rows.
+
 ## 2026-12-29
 - No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again (two or more queries each); no new date confirmed by an official source read in this run.
 - Official pages read (latest available copies dated Dec 28): admissions.bits-pilani.ac.in/FD/FD.html still says "Application form will be live by 28-DEC-2026 (tentative)"; no last date; exam dates or fee. BITSAT_LP page and bits-pilani.ac.in/BITSAT still show the 2026 cycle. bits-pilani.ac.in/BITS-Pilani-Admission-Brochure/ has a BITSAT-2027 heading only (no dates). BITSAT row unchanged until the official site shows the form live and dates.
