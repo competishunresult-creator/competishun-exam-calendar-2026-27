@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-31 (second run)
+- No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again (two or more queries each); no new date confirmed by an official source read in this run.
+- Official page read: manipal.edu/admissions/entrance-exams/manipal-entrance-test-met-overview/schedule. The Schedule tab content did not load (no dates shown; page still says Admissions Open 2026). MET row unchanged.
+- Leads checked (news only; not official): MET 2027 Phase 1 exam Apr 14-15 and Phase 2 May 15-16 (tentative); slot booking Mar 31 - Apr 2 (Careers360 and Deccan Herald Dec 29; no MAHE notice linked). JEE Main S1 admit card Jan 14 (CareerIndia Dec 26; no NTA notice). MHT CET 2027 PCM registration not started yet (Shiksha Dec 31). KCET Apr 16-17 and applications from Jan 10 (news only). GUJCET registration Dec 16-30 and exam Mar 28 (news only). NEET UG 2027 mode; KEAM Apr 21-26; NEST registration Jan 2027 (news only).
+- news/news.json unchanged; all items already reflected or listed as waiting.
+- verified_on stays 2026-12-31 for all 25 rows.
+
 ## 2026-12-31
 - JEE Main 2027: notes updated. S1 exam city intimation slip released Dec 30 2026. Official source: https://jeemain.nta.nic.in/ (page last updated Dec 30 2026; public notice "Advance Intimation of Examination City allotted to the Applicants of JEE (Main) 2027 (Session 1)" uploaded Dec 30; City Intimation links live in Candidate Activity). No date column changes.
 - All other 24 rows re-verified (two or more searches each); no new date confirmed by an official source read in this run.
