@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-31
+- JEE Main 2027: notes updated. S1 exam city intimation slip released Dec 30 2026. Official source: https://jeemain.nta.nic.in/ (page last updated Dec 30 2026; public notice "Advance Intimation of Examination City allotted to the Applicants of JEE (Main) 2027 (Session 1)" uploaded Dec 30; City Intimation links live in Candidate Activity). No date column changes.
+- All other 24 rows re-verified (two or more searches each); no new date confirmed by an official source read in this run.
+- Official pages read: admissions.bits-pilani.ac.in/FD/FD.html (copy of Dec 30) still shows the misaligned and tentative Important Dates list (e.g. "Start of BITSAT-2027 Application" 23-MAR-2027; Session-2 exam 03-MAY to 08-JUN); BITSAT row unchanged. aeee.amrita.edu: registration open; exam Apr 15 - May 7 2027 (FAQ says tentative); no last date or slot booking dates. nestexam.in: NEST 2027 page; registration "will be activated in January 2027"; Important Dates "To be updated soon".
+- Leads checked (news only; not official): KCET (UGCET) Apr 16-17 and applications Jan 10 - Feb 10 (Careers360 Dec 24; no KEA notice linked). GUJCET registration Dec 16-30 and exam Mar 28 2027 (Careers360 Dec 14; no GSEB notice linked). AEEE last date Apr 15 (Careers360 table; its own text says not declared). NEET UG 2027 mode (Nilekani panel; news only). KEAM Apr 21-26 (reported). CUET UG and MHT CET registration expected Jan (news only). JEE Main S1 admit card Jan 13 (news only).
+- news/news.json unchanged; all items already reflected or listed as waiting.
+- verified_on set to 2026-12-31 for all 25 rows.
+
 ## 2026-12-30 (second run)
 - No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again (two or more queries each); no new date confirmed by an official source read in this run.
 - Official page read: admissions.bits-pilani.ac.in/FD/FD.html (copy of Dec 30) still says the BITSAT-2027 form is live (posted Dec 28). Its Important Dates list is still misaligned (e.g. "Start of BITSAT-2027 Application" shown as 23-MAR-2027; Session-2 exam 03-MAY to 08-JUN starts before the Session-2 form opens) and is marked tentative. BITSAT row unchanged. BITSAT_LP page still shows 2026.
