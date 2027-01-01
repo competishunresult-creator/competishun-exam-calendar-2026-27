@@ -1,5 +1,11 @@
 # Changelog
 
+## 2027-01-01 (second run)
+- No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again; no new date confirmed by an official source read in this run.
+- Leads checked (news only; not official): GUJCET 2027 registration last date extended to Jan 6 and exam Mar 28 (Careers360 Dec 30; Shiksha; no GSEB notice linked; Careers360 text is self-contradictory). MHT CET 2027 registration not started; tentative Jan (Shiksha live blog Jan 1). MET Phase 1 exam Apr 14-15 (Careers360; Deccan Herald; Shiksha; no MAHE notice found). KCET Apr 16-17 and applications from Jan 10 (news only). JEE Main S1 admit card Jan 13/14 (news only). BITSAT session dates (Shiksha; official list still unclear). NEET UG 2027 mode; KEAM; NEST registration Jan 2027; CUET UG registration (news only).
+- news/news.json unchanged; all items already reflected or listed as waiting.
+- verified_on stays 2027-01-01 for all 25 rows.
+
 ## 2027-01-01
 - No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again (two or more queries each); no new date confirmed by an official source read in this run.
 - Official pages read: admissions.bits-pilani.ac.in/FD/FD.html (copy of Dec 31) still shows the misaligned and tentative Important Dates list (e.g. "Start of BITSAT-2027 Application" 23-MAR-2027; Session-2 exam 03-MAY to 08-JUN before Session-2 form opens 07-MAY); BITSAT row unchanged. aeee.amrita.edu (copy of Dec 31): registration open since Nov 7 2026; exam Apr 15 - May 7 2027 (tentative); no last date or slot booking dates.
