@@ -1,5 +1,12 @@
 # Changelog
 
+## 2027-01-01
+- No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again (two or more queries each); no new date confirmed by an official source read in this run.
+- Official pages read: admissions.bits-pilani.ac.in/FD/FD.html (copy of Dec 31) still shows the misaligned and tentative Important Dates list (e.g. "Start of BITSAT-2027 Application" 23-MAR-2027; Session-2 exam 03-MAY to 08-JUN before Session-2 form opens 07-MAY); BITSAT row unchanged. aeee.amrita.edu (copy of Dec 31): registration open since Nov 7 2026; exam Apr 15 - May 7 2027 (tentative); no last date or slot booking dates.
+- Leads checked (news only; not official): MET Phase 1 exam Apr 14-15 (Careers360; Deccan Herald; Shiksha). MHT CET PCM registration not started yet (Shiksha Dec 31). AEEE last date Apr 15 (Careers360 table; its own text says not declared). KCET Apr 16-17 and applications from Jan 10 (news only). GUJCET exam Mar 28 (news only). JEE Main S1 admit card Jan 13/14 and Session 1 withdrawal with partial fee refund (news only). NEET UG 2027 mode: Nilekani panel may suggest hybrid mode (news only). KEAM Apr 21-26 (reported). NEST registration Jan 2027 (news only).
+- news/news.json unchanged; all items already reflected or listed as waiting.
+- verified_on set to 2027-01-01 for all 25 rows.
+
 ## 2026-12-31 (second run)
 - No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again (two or more queries each); no new date confirmed by an official source read in this run.
 - Official page read: manipal.edu/admissions/entrance-exams/manipal-entrance-test-met-overview/schedule. The Schedule tab content did not load (no dates shown; page still says Admissions Open 2026). MET row unchanged.
