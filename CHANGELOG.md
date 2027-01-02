@@ -1,5 +1,13 @@
 # Changelog
 
+## 2027-01-02 (second run)
+- No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again (two or more queries each); no new date confirmed by an official source read in this run.
+- Official page read: cets.apsche.ap.gov.in/EAPCET/Eapcet/EAPCET_HomePage (stored copy): still shows AP EAPCET 2026 only; no 2027 schedule. AP EAPCET row unchanged.
+- New lead (news only; not official): AP EAPCET 2027 engineering Apr 9-13 and agriculture/pharmacy Apr 21-22 per APSCHE press note of Dec 31 2026 (Careers360; Shiksha; Hans India; CareerIndia). No APSCHE notice or PDF found in this run; waiting for official confirmation.
+- Other leads still waiting (news only): GUJCET last date Jan 6 and exam Mar 28; KCET Apr 16-17 and applications from Jan 10; MET Phase 1 Apr 14-15; KEAM Apr 21-26; BITSAT session dates and last date; MHT CET PCM registration not started (Shiksha live blog Jan 2); JEE Main S1 admit card Jan 13/14; NEET UG 2027 mode; NEST and CUET UG registration in Jan.
+- news/news.json unchanged; all items already reflected or listed as waiting.
+- verified_on stays 2027-01-02 for all 25 rows.
+
 ## 2027-01-02
 - No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again (two or more queries each); no new date confirmed by an official source read in this run.
 - Official pages read: nestexam.in (copy of Jan 1): registration "will be activated in January 2027"; Important Dates "To be updated soon"; NEST row unchanged. bits-pilani.ac.in/important-dates-bitsat/: dates table empty (page last modified 2023); BITSAT row unchanged.
