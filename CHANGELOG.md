@@ -1,5 +1,12 @@
 # Changelog
 
+## 2027-01-02
+- No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again (two or more queries each); no new date confirmed by an official source read in this run.
+- Official pages read: nestexam.in (copy of Jan 1): registration "will be activated in January 2027"; Important Dates "To be updated soon"; NEST row unchanged. bits-pilani.ac.in/important-dates-bitsat/: dates table empty (page last modified 2023); BITSAT row unchanged.
+- Leads checked (news only; not official): GUJCET 2027 last date extended to Jan 6 and exam Mar 28 (Careers360 and Shiksha Dec 30; no GSEB notice found; Careers360 text still self-contradictory). KCET Apr 16-17 and applications from Jan 10 (news only; no KEA notice found). MET Phase 1 exam Apr 14-15 (Careers360; Deccan Herald; Shiksha; no MAHE notice found). MHT CET PCM registration not started yet (Shiksha live blog Jan 1). BITSAT session dates (Shiksha; not on official site). JEE Main S1 admit card Jan 13/14 (news only). NEET UG 2027 mode; KEAM Apr 21-26; CUET UG registration (news only).
+- news/news.json unchanged; all items already reflected or listed as waiting.
+- verified_on set to 2027-01-02 for all 25 rows.
+
 ## 2027-01-01 (second run)
 - No date changes; all 25 rows re-verified (official-only rule). All 25 exams searched again; no new date confirmed by an official source read in this run.
 - Leads checked (news only; not official): GUJCET 2027 registration last date extended to Jan 6 and exam Mar 28 (Careers360 Dec 30; Shiksha; no GSEB notice linked; Careers360 text is self-contradictory). MHT CET 2027 registration not started; tentative Jan (Shiksha live blog Jan 1). MET Phase 1 exam Apr 14-15 (Careers360; Deccan Herald; Shiksha; no MAHE notice found). KCET Apr 16-17 and applications from Jan 10 (news only). JEE Main S1 admit card Jan 13/14 (news only). BITSAT session dates (Shiksha; official list still unclear). NEET UG 2027 mode; KEAM; NEST registration Jan 2027; CUET UG registration (news only).
